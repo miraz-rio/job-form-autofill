@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <title>আমার তথ্য</title>
+  <link rel="stylesheet" href="ui.css">
+  <style>
+    body { padding-bottom: 90px; }
+    header { padding: 18px max(16px, calc((100% - 880px) / 2)); }
+    nav { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; padding: 10px; background: #f5f8f6ee; border-bottom: 1px solid var(--line); }
+    nav a { padding: 4px 12px; border: 1px solid var(--line); border-radius: 20px; background: #fff; color: var(--dark); text-decoration: none; font-size: 13px; }
+    nav a:hover { border-color: var(--green); background: var(--soft); }
+    #form { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+    section { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px 18px; margin-top: 18px; padding: 18px 20px; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 2px 8px #0000000a; scroll-margin-top: 60px; }
+    h2 { grid-column: 1 / -1; margin: 0; padding-bottom: 6px; border-bottom: 2px solid var(--soft); color: var(--green); font-size: 16px; }
+    label { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+    input { width: 100%; padding: 8px 11px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: #1c2b24; font: 14px "Segoe UI", "Noto Sans Bengali", "Nirmala UI", sans-serif; }
+    input:focus { border-color: var(--green); outline: 3px solid #7cc9a255; }
+    input:placeholder-shown { background: #fbfcfb; border-style: dashed; }
+    img.preview { max-height: 110px; margin-top: 6px; align-self: flex-start; border: 1px solid var(--line); border-radius: 8px; }
+    .bar { position: fixed; z-index: 2; bottom: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; padding: 12px; background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -4px 14px #0000000f; }
+    #status { color: var(--green); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="icons/icon128.png" alt="">
+    <div><h1>আমার তথ্য</h1><p>তথ্য শুধু আপনার ব্রাউজারেই থাকে। যে ঘর খালি রাখবেন সেটা ফর্মে পূরণ হবে না।</p></div>
+  </header>
+  <nav id="nav"></nav>
+  <form id="form"></form>
+  <div class="bar">
+    <button id="save" class="primary">✔ সেভ করো</button>
+    <button id="export">⇩ ব্যাকআপ নামাও</button>
+    <button id="import">⇧ ব্যাকআপ থেকে আনো</button>
+    <input id="file" type="file" accept=".json" hidden>
+    <span id="status" role="status"></span>
+  </div>
+  <script src="default-profile.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

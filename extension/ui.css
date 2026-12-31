@@ -1,0 +1,13 @@
+:root { --green: #1f7a4d; --dark: #14553a; --soft: #eef6f1; --line: #dbe5df; --muted: #66756d; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f8f6; color: #1c2b24; font: 14px/1.5 "Segoe UI", "Noto Sans Bengali", "Nirmala UI", sans-serif; }
+header { display: flex; align-items: center; gap: 12px; color: #fff; background: linear-gradient(135deg, var(--dark), #2b9a66); }
+header img { width: 40px; height: 40px; }
+h1 { margin: 0; font-size: 17px; }
+header p { margin: 0; opacity: .85; font-size: 12px; }
+button { padding: 9px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--dark); font: inherit; font-weight: 600; cursor: pointer; transition: .15s; }
+button:hover { border-color: var(--green); background: var(--soft); }
+button.primary { border-color: var(--green); background: var(--green); color: #fff; box-shadow: 0 3px 10px #1f7a4d44; }
+button.primary:hover { background: var(--dark); }
+button:disabled { opacity: .6; cursor: wait; }
+:focus-visible { outline: 3px solid #7cc9a2; outline-offset: 1px; }
